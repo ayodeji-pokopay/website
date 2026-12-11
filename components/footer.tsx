@@ -18,6 +18,7 @@ const groups = [
       { href: "/blog", label: "Blog" },
       { href: "/careers", label: "Careers" },
       { href: "/contact", label: "Contact" },
+      { href: "/support", label: "Support" },
       { href: "https://dashboard.pokopayng.com", label: "Sign in", external: true },
     ],
   },

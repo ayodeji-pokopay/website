@@ -14,6 +14,7 @@ const routes: Array<{ path: string; priority: number; changeFrequency: MetadataR
   { path: "/company", priority: 0.5, changeFrequency: "monthly" },
   { path: "/careers", priority: 0.5, changeFrequency: "monthly" },
   { path: "/contact", priority: 0.5, changeFrequency: "yearly" },
+  { path: "/support", priority: 0.5, changeFrequency: "monthly" },
   { path: "/legal/terms", priority: 0.3, changeFrequency: "yearly" },
   { path: "/legal/privacy", priority: 0.3, changeFrequency: "yearly" },
   { path: "/legal/pci-notice", priority: 0.3, changeFrequency: "yearly" },

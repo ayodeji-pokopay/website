@@ -19,6 +19,13 @@ const CSP = [
 ].join("; ");
 
 const nextConfig: NextConfig = {
+  // Short, shareable URLs (app-store listings, receipts, printed material).
+  async redirects() {
+    return [
+      { source: "/privacy", destination: "/legal/privacy", permanent: true },
+      { source: "/terms", destination: "/legal/terms", permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
